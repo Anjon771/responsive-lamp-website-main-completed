@@ -1,77 +1,46 @@
 <!DOCTYPE html>
-   <html lang="en">
-   <head>
-      <meta charset="UTF-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-      <!--=============== FAVICON ===============-->
-      <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
-
-      <!--=============== REMIXICONS ===============-->
-      <link href="https://cdn.jsdelivr.net/npm/remixicon@3.2.0/fonts/remixicon.css" rel="stylesheet">
-
-      <!--=============== SWIPER CSS ===============-->
-      <link rel="stylesheet" href="">
-
-      <!--=============== CSS ===============-->
-      <link rel="stylesheet" href="assets/css/styles.css">
-
-      <title>Responsive lamp website - Bedimcode</title>
-   </head>
-   <body>
-      <!--==================== HEADER ====================-->
-      <header class="header" id="header">
-         
-      </header>
-
-      <!--==================== MAIN ====================-->
-      <main class="main">
-         <!--==================== HOME ====================-->
-         <section class="home section" id="home">
-            
-         </section>
-
-         <!--==================== POPULAR ====================-->
-         <section class="popular section" id="popular">
-            
-         </section>
-
-         <!--==================== CHOOSE ====================-->
-         <section class="choose section" id="choose">
-            
-         </section>
-
-         <!--==================== FEATURES ====================-->
-         <section class="features section">
-            
-         </section>
-
-         <!--==================== PRODUCTS ====================-->
-         <section class="products section" id="products">
-            
-         </section>
-
-         <!--==================== JOIN ====================-->
-         <section class="join section">
-            
-         </section>
-      </main>
-
-      <!--==================== FOOTER ====================-->
-      <footer class="footer">
-         
-      </footer>
-
-      <!--========== SCROLL UP ==========-->
-
-
-      <!--=============== SCROLLREVEAL ===============-->
-      <script src=""></script>
-
-      <!--=============== SWIPER JS ===============-->
-      <script src=""></script>
-
-      <!--=============== MAIN JS ===============-->
-      <script src="assets/js/main.js"></script>
-   </body>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunlight | Hanging lamps</title>
+<meta name="claude:search" content="A lamp shop where you pull a cord to switch the light on, change how warm it is, and watch five lamps come on as evening falls.">
+<meta name="description" content="A lamp shop where you pull a cord to switch the light on, change how warm it is, and watch five lamps come on as evening falls.">
+<link rel="icon" href="img/modern.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Sunlight</a>
+  <nav aria-label="Main"><a href="#evening">Evening</a><a href="#warm">Warm or cool</a><a href="#shop">Lamps</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="room"><div class="wrap">
+  <div class="say"><h1><span><i>Pull the</i></span> <span><i>cord</i></span></h1><p id="mood">It's dark in here.</p><a class="btn" href="#shop">See the lamps</a></div>
+  <div class="hang"><div class="cone" aria-hidden="true"></div><img src="img/features.webp" alt="A dark blue metal lamp hanging from a cable" width="561" height="700">
+  <button id="cord" type="button" aria-pressed="false" aria-label="Light"><i></i></button></div>
+</div></section>
+<section class="evening" id="evening" data-pin><div class="stage"><div class="wrap"><h2 id="clock">5:00 pm</h2><p id="ev"></p></div>
+  <div class="lamps" aria-hidden="true"><div style="left:12%;--l:26vh"><b></b><img src="img/industrial.webp" alt=""></div><div style="left:30%;--l:14vh"><b></b><img src="img/naked.webp" alt=""></div><div style="left:50%;--l:20vh"><b></b><img src="img/home.webp" alt=""></div><div style="left:70%;--l:34vh"><b></b><img src="img/round.webp" alt=""></div><div style="left:88%;--l:24vh"><b></b><img src="img/ultrawide.webp" alt=""></div></div></div></section>
+<section class="warm" id="warm"><div class="wrap two"><div><h2>Warm or cool?</h2><p>Bulbs come in different whites. Slide to see each one on the same table.</p>
+  <label for="k"><strong id="kv"></strong> <span id="kt"></span></label><input id="k" type="range" min="2000" max="6500" step="100" value="2700"></div>
+  <div class="demo" aria-hidden="true"><i></i><img src="img/superjet.webp" alt=""></div></div></section>
+<section class="shop" id="shop"><div class="wrap"><h2>Lamps</h2><div id="filter" role="group" aria-label="Filter the lamps"></div><ul id="list"></ul></div></section>
+</main>
+<footer><div class="wrap foot">
+<div><h2>Leave one on</h2></div>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your basket</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="script.js"></script>
+<script src="motion.js"></script>
+</body>
 </html>
